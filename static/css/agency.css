@@ -922,6 +922,22 @@ i.fas {
     box-shadow: -5px 5px 20px #eee;
     border-radius: 3px;
 }
+
+@media (min-width: 768px) {
+  .publication .publication-left {
+    align-self: start;
+    aspect-ratio: 16 / 9;
+    background: #fff;
+  }
+
+  .publication .publication-left img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+  }
+}
 .publication .publication-right {
     margin-left: 18px;
 }
