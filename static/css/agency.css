@@ -925,8 +925,8 @@ i.fas {
 
 @media (min-width: 768px) {
   .publication .publication-left {
-    align-self: start;
-    aspect-ratio: 16 / 9;
+    align-self: stretch;
+    height: 100%;
     background: #fff;
   }
 
@@ -936,6 +936,7 @@ i.fas {
     height: 100%;
     object-fit: contain;
     object-position: center;
+    background: #fff;
   }
 }
 .publication .publication-right {
