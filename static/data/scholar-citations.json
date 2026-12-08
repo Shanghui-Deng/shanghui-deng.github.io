@@ -5,16 +5,16 @@
     "profile_url": "https://scholar.google.com/citations?user=9RAuZ4YAAAAJ"
   },
   "summary": {
-    "total_citations": 138,
-    "citations_since": 138,
-    "h_index": 6,
-    "h_index_since": 6,
+    "total_citations": 144,
+    "citations_since": 144,
+    "h_index": 7,
+    "h_index_since": 7,
     "i10_index": 6,
     "i10_index_since": 6,
     "since_year": 2021,
-    "publication_count": 12
+    "publication_count": 13
   },
-  "updated_at": "2026-12-07T06:11:50.928099+00:00",
+  "updated_at": "2026-12-08T09:47:58.840920+00:00",
   "citations_by_year": [
     {
       "year": 2022,
@@ -34,19 +34,29 @@
     },
     {
       "year": 2026,
-      "citations": 67
+      "citations": 73
     }
   ],
   "publications": [
     {
+      "citation_id": "9RAuZ4YAAAAJ:roLk4NBRz8UC",
+      "title": "Causal Information Minimization for Robust Multi-View Clustering",
+      "authors": "S Deng, X Zheng, C Tang, Y Liu, K Sun, J Zhuo, J Zhang, X Liu",
+      "publication": "IEEE Transactions on Pattern Analysis and Machine Intelligence, 2026",
+      "year": 2026,
+      "article_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9RAuZ4YAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9RAuZ4YAAAAJ:roLk4NBRz8UC",
+      "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&user=9RAuZ4YAAAAJ&citation_for_view=9RAuZ4YAAAAJ:roLk4NBRz8UC",
+      "citations": 0
+    },
+    {
       "citation_id": "9RAuZ4YAAAAJ:LkGwnXOMwfcC",
-      "title": "Implicit Rank-Minimizing Representation-Based Cross-View Interaction and Fusion for Multiview Clustering",
+      "title": "Implicit rank-minimizing representation-based cross-view interaction and fusion for multiview clustering",
       "authors": "S Deng, X Zheng, W Yan, K Sun, C Tang, X Liu",
       "publication": "IEEE Transactions on Systems, Man, and Cybernetics: Systems, 2026",
       "year": 2026,
       "article_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9RAuZ4YAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9RAuZ4YAAAAJ:LkGwnXOMwfcC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&user=9RAuZ4YAAAAJ&citation_for_view=9RAuZ4YAAAAJ:LkGwnXOMwfcC",
-      "citations": 0
+      "citations": 1
     },
     {
       "citation_id": "9RAuZ4YAAAAJ:ufrVoPGSRksC",
@@ -76,7 +86,7 @@
       "year": 2026,
       "article_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9RAuZ4YAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9RAuZ4YAAAAJ:YsMSGLbcyi4C",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&user=9RAuZ4YAAAAJ&citation_for_view=9RAuZ4YAAAAJ:YsMSGLbcyi4C",
-      "citations": 3
+      "citations": 4
     },
     {
       "citation_id": "9RAuZ4YAAAAJ:W7OEmFMy1HYC",
@@ -86,7 +96,7 @@
       "year": 2026,
       "article_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9RAuZ4YAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9RAuZ4YAAAAJ:W7OEmFMy1HYC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&user=9RAuZ4YAAAAJ&citation_for_view=9RAuZ4YAAAAJ:W7OEmFMy1HYC",
-      "citations": 6
+      "citations": 8
     },
     {
       "citation_id": "9RAuZ4YAAAAJ:zYLM7Y9cAGgC",
@@ -96,7 +106,7 @@
       "year": 2025,
       "article_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9RAuZ4YAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9RAuZ4YAAAAJ:zYLM7Y9cAGgC",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&user=9RAuZ4YAAAAJ&citation_for_view=9RAuZ4YAAAAJ:zYLM7Y9cAGgC",
-      "citations": 10
+      "citations": 11
     },
     {
       "citation_id": "9RAuZ4YAAAAJ:IjCSPb-OGe4C",
@@ -106,7 +116,7 @@
       "year": 2025,
       "article_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9RAuZ4YAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9RAuZ4YAAAAJ:IjCSPb-OGe4C",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&user=9RAuZ4YAAAAJ&citation_for_view=9RAuZ4YAAAAJ:IjCSPb-OGe4C",
-      "citations": 19
+      "citations": 20
     },
     {
       "citation_id": "9RAuZ4YAAAAJ:d1gkVwhDpl0C",
