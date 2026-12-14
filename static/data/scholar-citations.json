@@ -5,8 +5,8 @@
     "profile_url": "https://scholar.google.com/citations?user=9RAuZ4YAAAAJ"
   },
   "summary": {
-    "total_citations": 143,
-    "citations_since": 143,
+    "total_citations": 144,
+    "citations_since": 144,
     "h_index": 7,
     "h_index_since": 7,
     "i10_index": 6,
@@ -14,7 +14,7 @@
     "since_year": 2021,
     "publication_count": 13
   },
-  "updated_at": "2026-12-12T13:40:11.331768+00:00",
+  "updated_at": "2026-12-14T12:25:09.224312+00:00",
   "citations_by_year": [
     {
       "year": 2022,
@@ -34,7 +34,7 @@
     },
     {
       "year": 2026,
-      "citations": 72
+      "citations": 73
     }
   ],
   "publications": [
@@ -136,7 +136,7 @@
       "year": 2023,
       "article_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=9RAuZ4YAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=9RAuZ4YAAAAJ:u5HHmVD_uO8C",
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&user=9RAuZ4YAAAAJ&citation_for_view=9RAuZ4YAAAAJ:u5HHmVD_uO8C",
-      "citations": 42
+      "citations": 43
     },
     {
       "citation_id": "9RAuZ4YAAAAJ:9yKSN-GCB0IC",
