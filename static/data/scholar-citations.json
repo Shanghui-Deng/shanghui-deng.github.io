@@ -14,7 +14,7 @@
     "since_year": 2021,
     "publication_count": 13
   },
-  "updated_at": "2026-12-14T12:25:09.224312+00:00",
+  "updated_at": "2026-12-15T18:17:27.496789+00:00",
   "citations_by_year": [
     {
       "year": 2022,
@@ -30,11 +30,11 @@
     },
     {
       "year": 2025,
-      "citations": 40
+      "citations": 39
     },
     {
       "year": 2026,
-      "citations": 73
+      "citations": 74
     }
   ],
   "publications": [
